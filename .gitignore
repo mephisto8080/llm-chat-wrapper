@@ -1,0 +1,17 @@
+# Wheel files
+*.whl
+wheel/
+
+# Archives
+*.tar
+*.tar.gz
+*.tar.xz
+*.zip
+*.xz
+
+# Logs
+logs/
+log/
+
+# Python
+__pycache__/
